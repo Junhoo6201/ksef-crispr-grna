@@ -1,0 +1,13 @@
+# 모델이 필요 없는 분석(표 2·표 3·교란 배제·도판)에 필요한 전부
+numpy>=2.5
+scipy>=1.18
+pandas>=2.2
+matplotlib==3.11.2   # fig/ 의 그림을 바이트까지 맞추려면 이 판본
+openpyxl>=3.1        # 원자료 xlsx 를 직접 세어 볼 때만
+
+# 모델 학습·예측이 필요한 스크립트에만 추가로 필요
+# phase2_model.py, phase3_pareto.py, phase4_interpret.py, phase5_validate.py,
+# phase6_baseline.py, phase7_knee_k.py, determinism_check.py,
+# F_ism_gc_recompute.py, G_front_exact_recheck.py, H_ism_tm_recompute.py
+torch>=2.15
+biopython>=1.88   # 서열 특징 재계산(융해온도 3종)에만 필요
