@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "enzyme": "야생형 SpCas9",
+      "valid": 55604,
+      "kept": 53937,
+      "dropped": 1667,
+      "dropped_pct": 3.0
+    },
+    {
+      "enzyme": "eSpCas9(1.1)",
+      "valid": 58617,
+      "kept": 53937,
+      "dropped": 4680,
+      "dropped_pct": 8.0
+    },
+    {
+      "enzyme": "SpCas9-HF1",
+      "valid": 56888,
+      "kept": 53937,
+      "dropped": 2951,
+      "dropped_pct": 5.2
+    }
+  ],
+  "n_common": 53937,
+  "source": "DeepHF_SuppData2_original.xlsx"
+}
